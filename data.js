@@ -307,7 +307,7 @@ window.DB = {
 "palabras": 13,
 "imagenes": [
 {
-"src": "img/juegos/j001-pases-por-parejas-1.png",
+"src": "j001-pases-por-parejas-1.png",
 "w": 336,
 "h": 245,
 "origen": "Image4"
@@ -353,7 +353,7 @@ window.DB = {
 "palabras": 70,
 "imagenes": [
 {
-"src": "img/juegos/j002-drills-de-desmarque-1.png",
+"src": "j002-drills-de-desmarque-1.png",
 "w": 517,
 "h": 250,
 "origen": "Image5"
@@ -398,7 +398,7 @@ window.DB = {
 "palabras": 52,
 "imagenes": [
 {
-"src": "img/juegos/j003-pases-en-orden-1.png",
+"src": "j003-pases-en-orden-1.png",
 "w": 451,
 "h": 275,
 "origen": "Image6"
@@ -445,7 +445,7 @@ window.DB = {
 "palabras": 24,
 "imagenes": [
 {
-"src": "img/juegos/j004-juego-de-los-10-pases-1.png",
+"src": "j004-juego-de-los-10-pases-1.png",
 "w": 547,
 "h": 481,
 "origen": "Image7"
@@ -492,7 +492,7 @@ window.DB = {
 "palabras": 15,
 "imagenes": [
 {
-"src": "img/juegos/j005-partido-1.png",
+"src": "j005-partido-1.png",
 "w": 553,
 "h": 505,
 "origen": "Image8"
@@ -537,13 +537,13 @@ window.DB = {
 "palabras": 26,
 "imagenes": [
 {
-"src": "img/juegos/j006-a-por-la-seta-1.png",
+"src": "j006-a-por-la-seta-1.png",
 "w": 472,
 "h": 290,
 "origen": "Image9"
 },
 {
-"src": "img/juegos/j006-a-por-la-seta-2.png",
+"src": "j006-a-por-la-seta-2.png",
 "w": 410,
 "h": 156,
 "origen": "Image10"
@@ -589,7 +589,7 @@ window.DB = {
 "palabras": 19,
 "imagenes": [
 {
-"src": "img/juegos/j007-migas-de-pan-1.png",
+"src": "j007-migas-de-pan-1.png",
 "w": 362,
 "h": 110,
 "origen": "Image11"
@@ -664,13 +664,13 @@ window.DB = {
 "palabras": 33,
 "imagenes": [
 {
-"src": "img/juegos/j009-pilla-pilla-con-pelota-1.png",
+"src": "j009-pilla-pilla-con-pelota-1.png",
 "w": 661,
 "h": 345,
 "origen": "Image24"
 },
 {
-"src": "img/juegos/j009-pilla-pilla-con-pelota-2.png",
+"src": "j009-pilla-pilla-con-pelota-2.png",
 "w": 485,
 "h": 325,
 "origen": "Image25"
@@ -716,7 +716,7 @@ window.DB = {
 "palabras": 38,
 "imagenes": [
 {
-"src": "img/juegos/j010-juego-de-los-10-pases-1.png",
+"src": "j010-juego-de-los-10-pases-1.png",
 "w": 661,
 "h": 347,
 "origen": "Image26"
@@ -789,13 +789,13 @@ window.DB = {
 "palabras": 38,
 "imagenes": [
 {
-"src": "img/juegos/j012-corta-hilos-1.png",
+"src": "j012-corta-hilos-1.png",
 "w": 435,
 "h": 416,
 "origen": "Image16"
 },
 {
-"src": "img/juegos/j012-corta-hilos-2.png",
+"src": "j012-corta-hilos-2.png",
 "w": 401,
 "h": 400,
 "origen": "Image17"
@@ -905,7 +905,7 @@ window.DB = {
 "palabras": 37,
 "imagenes": [
 {
-"src": "img/juegos/j015-juego-en-duos-1.png",
+"src": "j015-juego-en-duos-1.png",
 "w": 412,
 "h": 413,
 "origen": "Image14"
@@ -950,7 +950,7 @@ window.DB = {
 "palabras": 54,
 "imagenes": [
 {
-"src": "img/juegos/j016-balontiro-1.png",
+"src": "j016-balontiro-1.png",
 "w": 836,
 "h": 422,
 "origen": "Image15"
@@ -1025,7 +1025,7 @@ window.DB = {
 "palabras": 11,
 "imagenes": [
 {
-"src": "img/juegos/j018-cola-de-zorro-1.png",
+"src": "j018-cola-de-zorro-1.png",
 "w": 592,
 "h": 447,
 "origen": "Image29"
@@ -1070,7 +1070,7 @@ window.DB = {
 "palabras": 15,
 "imagenes": [
 {
-"src": "img/juegos/j019-variante-cola-de-zorro-1.png",
+"src": "j019-variante-cola-de-zorro-1.png",
 "w": 512,
 "h": 212,
 "origen": "Image30"
@@ -1148,7 +1148,7 @@ window.DB = {
 "palabras": 46,
 "imagenes": [
 {
-"src": "img/juegos/j021-carrera-de-relevos-1.png",
+"src": "j021-carrera-de-relevos-1.png",
 "w": 841,
 "h": 125,
 "origen": "Image23"
@@ -1194,7 +1194,7 @@ window.DB = {
 "palabras": 45,
 "imagenes": [
 {
-"src": "img/juegos/j022-aros-de-colores-1.png",
+"src": "j022-aros-de-colores-1.png",
 "w": 596,
 "h": 335,
 "origen": "Image22"
@@ -1271,7 +1271,7 @@ window.DB = {
 "palabras": 40,
 "imagenes": [
 {
-"src": "img/juegos/j024-el-semaforo-1.png",
+"src": "j024-el-semaforo-1.png",
 "w": 643,
 "h": 410,
 "origen": "Image27"
@@ -1317,7 +1317,7 @@ window.DB = {
 "palabras": 33,
 "imagenes": [
 {
-"src": "img/juegos/j025-limpiar-la-casa-1.png",
+"src": "j025-limpiar-la-casa-1.png",
 "w": 591,
 "h": 286,
 "origen": "Image28"
@@ -1390,7 +1390,7 @@ window.DB = {
 "palabras": 36,
 "imagenes": [
 {
-"src": "img/juegos/j027-la-cadeneta-1.png",
+"src": "j027-la-cadeneta-1.png",
 "w": 355,
 "h": 202,
 "origen": "Image12"
@@ -1435,7 +1435,7 @@ window.DB = {
 "palabras": 51,
 "imagenes": [
 {
-"src": "img/juegos/j028-el-duelo-1.png",
+"src": "j028-el-duelo-1.png",
 "w": 350,
 "h": 245,
 "origen": "Image13"
@@ -1510,13 +1510,13 @@ window.DB = {
 "palabras": 19,
 "imagenes": [
 {
-"src": "img/juegos/j030-pasa-y-escapa-1.png",
+"src": "j030-pasa-y-escapa-1.png",
 "w": 550,
 "h": 560,
 "origen": "Image18"
 },
 {
-"src": "img/juegos/j030-pasa-y-escapa-2.png",
+"src": "j030-pasa-y-escapa-2.png",
 "w": 398,
 "h": 397,
 "origen": "Image19"
@@ -1561,13 +1561,13 @@ window.DB = {
 "palabras": 40,
 "imagenes": [
 {
-"src": "img/juegos/j031-el-mensajero-1.png",
+"src": "j031-el-mensajero-1.png",
 "w": 443,
 "h": 403,
 "origen": "Image20"
 },
 {
-"src": "img/juegos/j031-el-mensajero-2.png",
+"src": "j031-el-mensajero-2.png",
 "w": 436,
 "h": 396,
 "origen": "Image21"
@@ -1642,7 +1642,7 @@ window.DB = {
 "palabras": 87,
 "imagenes": [
 {
-"src": "img/juegos/j033-la-red-y-las-presas-1.png",
+"src": "j033-la-red-y-las-presas-1.png",
 "w": 697,
 "h": 572,
 "origen": "Image36"
@@ -1688,7 +1688,7 @@ window.DB = {
 "palabras": 88,
 "imagenes": [
 {
-"src": "img/juegos/j034-los-cuatro-castillos-1.png",
+"src": "j034-los-cuatro-castillos-1.png",
 "w": 455,
 "h": 263,
 "origen": "Image38"
@@ -1768,7 +1768,7 @@ window.DB = {
 "palabras": 73,
 "imagenes": [
 {
-"src": "img/juegos/j036-el-ciempies-1.png",
+"src": "j036-el-ciempies-1.png",
 "w": 581,
 "h": 147,
 "origen": "Image48"
@@ -1819,7 +1819,7 @@ window.DB = {
 "palabras": 185,
 "imagenes": [
 {
-"src": "img/juegos/j037-circuito-expres-1.png",
+"src": "j037-circuito-expres-1.png",
 "w": 787,
 "h": 340,
 "origen": "Image49"
@@ -1898,7 +1898,7 @@ window.DB = {
 "palabras": 43,
 "imagenes": [
 {
-"src": "img/juegos/j039-caza-aros-1.png",
+"src": "j039-caza-aros-1.png",
 "w": 372,
 "h": 160,
 "origen": "Image32"
@@ -1944,7 +1944,7 @@ window.DB = {
 "palabras": 32,
 "imagenes": [
 {
-"src": "img/juegos/j040-el-foso-1.png",
+"src": "j040-el-foso-1.png",
 "w": 295,
 "h": 310,
 "origen": "Image33"
@@ -2020,7 +2020,7 @@ window.DB = {
 "palabras": 55,
 "imagenes": [
 {
-"src": "img/juegos/j042-rondo-de-transicion-con-esfuerzos-1.png",
+"src": "j042-rondo-de-transicion-con-esfuerzos-1.png",
 "w": 1376,
 "h": 768,
 "origen": "Image50"
@@ -2066,7 +2066,7 @@ window.DB = {
 "palabras": 18,
 "imagenes": [
 {
-"src": "img/juegos/j043-balon-cono-1.png",
+"src": "j043-balon-cono-1.png",
 "w": 1376,
 "h": 768,
 "origen": "Image51"
@@ -2141,13 +2141,13 @@ window.DB = {
 "palabras": 55,
 "imagenes": [
 {
-"src": "img/juegos/j045-datchball-1.png",
+"src": "j045-datchball-1.png",
 "w": 500,
 "h": 442,
 "origen": "Image46"
 },
 {
-"src": "img/juegos/j045-datchball-2.png",
+"src": "j045-datchball-2.png",
 "w": 496,
 "h": 497,
 "origen": "Image45"
@@ -2192,7 +2192,7 @@ window.DB = {
 "palabras": 66,
 "imagenes": [
 {
-"src": "img/juegos/j046-gallina-lobos-y-granjeros-1.png",
+"src": "j046-gallina-lobos-y-granjeros-1.png",
 "w": 1087,
 "h": 547,
 "origen": "Image47"
@@ -2270,7 +2270,7 @@ window.DB = {
 "palabras": 79,
 "imagenes": [
 {
-"src": "img/juegos/j048-tres-en-raya-1.png",
+"src": "j048-tres-en-raya-1.png",
 "w": 565,
 "h": 506,
 "origen": "Image41"
@@ -2319,7 +2319,7 @@ window.DB = {
 "palabras": 81,
 "imagenes": [
 {
-"src": "img/juegos/j049-luz-verde-luz-roja-1.png",
+"src": "j049-luz-verde-luz-roja-1.png",
 "w": 1115,
 "h": 575,
 "origen": "Image44"
@@ -2398,7 +2398,7 @@ window.DB = {
 "palabras": 53,
 "imagenes": [
 {
-"src": "img/juegos/j051-rompe-defensas-1.png",
+"src": "j051-rompe-defensas-1.png",
 "w": 390,
 "h": 90,
 "origen": "Image34"
@@ -2444,7 +2444,7 @@ window.DB = {
 "palabras": 76,
 "imagenes": [
 {
-"src": "img/juegos/j052-rugby-sin-contacto-1.png",
+"src": "j052-rugby-sin-contacto-1.png",
 "w": 440,
 "h": 277,
 "origen": "Image35"
@@ -2520,7 +2520,7 @@ window.DB = {
 "palabras": 108,
 "imagenes": [
 {
-"src": "img/juegos/j054-bote-parada-y-finalizacion-1.png",
+"src": "j054-bote-parada-y-finalizacion-1.png",
 "w": 1376,
 "h": 768,
 "origen": "Image52"
@@ -2566,7 +2566,7 @@ window.DB = {
 "palabras": 104,
 "imagenes": [
 {
-"src": "img/juegos/j055-2x1-fijar-y-pasar-1.png",
+"src": "j055-2x1-fijar-y-pasar-1.png",
 "w": 1063,
 "h": 992,
 "origen": "Image53"
@@ -2643,31 +2643,31 @@ window.DB = {
 "palabras": 80,
 "imagenes": [
 {
-"src": "img/juegos/j057-beisbol-de-dos-pelotas-1.png",
+"src": "j057-beisbol-de-dos-pelotas-1.png",
 "w": 776,
 "h": 777,
 "origen": "Image37"
 },
 {
-"src": "img/juegos/j057-beisbol-de-dos-pelotas-2.png",
+"src": "j057-beisbol-de-dos-pelotas-2.png",
 "w": 796,
 "h": 393,
 "origen": "Image39"
 },
 {
-"src": "img/juegos/j057-beisbol-de-dos-pelotas-3.png",
+"src": "j057-beisbol-de-dos-pelotas-3.png",
 "w": 797,
 "h": 397,
 "origen": "Image40"
 },
 {
-"src": "img/juegos/j057-beisbol-de-dos-pelotas-4.png",
+"src": "j057-beisbol-de-dos-pelotas-4.png",
 "w": 796,
 "h": 397,
 "origen": "Image42"
 },
 {
-"src": "img/juegos/j057-beisbol-de-dos-pelotas-5.png",
+"src": "j057-beisbol-de-dos-pelotas-5.png",
 "w": 805,
 "h": 403,
 "origen": "Image43"
@@ -2747,7 +2747,7 @@ window.DB = {
 "palabras": 26,
 "imagenes": [
 {
-"src": "img/juegos/j059-ve-y-dale-1.png",
+"src": "j059-ve-y-dale-1.png",
 "w": 208,
 "h": 280,
 "origen": "Image61"
@@ -2796,7 +2796,7 @@ window.DB = {
 "palabras": 61,
 "imagenes": [
 {
-"src": "img/juegos/j060-practica-de-los-diferentes-golpeos-1.png",
+"src": "j060-practica-de-los-diferentes-golpeos-1.png",
 "w": 1127,
 "h": 588,
 "origen": "Image60"
@@ -2871,7 +2871,7 @@ window.DB = {
 "palabras": 61,
 "imagenes": [
 {
-"src": "img/juegos/j062-que-no-caiga-1.png",
+"src": "j062-que-no-caiga-1.png",
 "w": 192,
 "h": 197,
 "origen": "Image64"
@@ -2917,7 +2917,7 @@ window.DB = {
 "palabras": 78,
 "imagenes": [
 {
-"src": "img/juegos/j063-toques-inteligentes-1.png",
+"src": "j063-toques-inteligentes-1.png",
 "w": 235,
 "h": 172,
 "origen": "Image65"
@@ -2992,7 +2992,7 @@ window.DB = {
 "palabras": 13,
 "imagenes": [
 {
-"src": "img/juegos/j065-simon-dice-1.png",
+"src": "j065-simon-dice-1.png",
 "w": 386,
 "h": 262,
 "origen": "Image54"
@@ -3037,7 +3037,7 @@ window.DB = {
 "palabras": 46,
 "imagenes": [
 {
-"src": "img/juegos/j066-el-duelo-1.png",
+"src": "j066-el-duelo-1.png",
 "w": 285,
 "h": 230,
 "origen": "Image55"
@@ -3113,7 +3113,7 @@ window.DB = {
 "palabras": 79,
 "imagenes": [
 {
-"src": "img/juegos/j068-el-dragon-del-datchball-1.png",
+"src": "j068-el-dragon-del-datchball-1.png",
 "w": 673,
 "h": 329,
 "origen": "Image69"
@@ -3158,7 +3158,7 @@ window.DB = {
 "palabras": 28,
 "imagenes": [
 {
-"src": "img/juegos/j069-esquivar-y-atrapar-1.png",
+"src": "j069-esquivar-y-atrapar-1.png",
 "w": 651,
 "h": 333,
 "origen": "Image68"
@@ -3305,7 +3305,7 @@ window.DB = {
 "palabras": 18,
 "imagenes": [
 {
-"src": "img/juegos/j073-recepcion-y-pase-1.png",
+"src": "j073-recepcion-y-pase-1.png",
 "w": 641,
 "h": 521,
 "origen": "Image62"
@@ -3352,7 +3352,7 @@ window.DB = {
 "palabras": 26,
 "imagenes": [
 {
-"src": "img/juegos/j074-circuito-1.png",
+"src": "j074-circuito-1.png",
 "w": 565,
 "h": 576,
 "origen": "Image63"
@@ -3427,7 +3427,7 @@ window.DB = {
 "palabras": 34,
 "imagenes": [
 {
-"src": "img/juegos/j076-que-no-caiga-1.png",
+"src": "j076-que-no-caiga-1.png",
 "w": 267,
 "h": 197,
 "origen": "Image66"
@@ -3473,7 +3473,7 @@ window.DB = {
 "palabras": 71,
 "imagenes": [
 {
-"src": "img/juegos/j077-mini-kin-ball-1.png",
+"src": "j077-mini-kin-ball-1.png",
 "w": 480,
 "h": 451,
 "origen": "Image67"
@@ -3549,7 +3549,7 @@ window.DB = {
 "palabras": 65,
 "imagenes": [
 {
-"src": "img/juegos/j079-carreritas-1.png",
+"src": "j079-carreritas-1.png",
 "w": 282,
 "h": 272,
 "origen": "Image56"
@@ -3594,7 +3594,7 @@ window.DB = {
 "palabras": 33,
 "imagenes": [
 {
-"src": "img/juegos/j080-sigue-las-ordenes-1.png",
+"src": "j080-sigue-las-ordenes-1.png",
 "w": 223,
 "h": 122,
 "origen": "Image57"
@@ -3640,7 +3640,7 @@ window.DB = {
 "palabras": 49,
 "imagenes": [
 {
-"src": "img/juegos/j081-panuelito-basket-1.png",
+"src": "j081-panuelito-basket-1.png",
 "w": 357,
 "h": 155,
 "origen": "Image58"
@@ -3686,7 +3686,7 @@ window.DB = {
 "palabras": 50,
 "imagenes": [
 {
-"src": "img/juegos/j082-ida-y-vuelta-1.png",
+"src": "j082-ida-y-vuelta-1.png",
 "w": 196,
 "h": 231,
 "origen": "Image59"
@@ -3797,7 +3797,7 @@ window.DB = {
 "palabras": 27,
 "imagenes": [
 {
-"src": "img/juegos/j085-que-no-caiga-pickleball-1.png",
+"src": "j085-que-no-caiga-pickleball-1.png",
 "w": 496,
 "h": 390,
 "origen": "Image71"
@@ -3844,7 +3844,7 @@ window.DB = {
 "palabras": 26,
 "imagenes": [
 {
-"src": "img/juegos/j086-ejercicio-de-tecnica-golpe-de-derecha-1.png",
+"src": "j086-ejercicio-de-tecnica-golpe-de-derecha-1.png",
 "w": 498,
 "h": 347,
 "origen": "Image72"
@@ -3891,7 +3891,7 @@ window.DB = {
 "palabras": 40,
 "imagenes": [
 {
-"src": "img/juegos/j087-ejercicio-de-tecnica-lanzamiento-y-devol-1.png",
+"src": "j087-ejercicio-de-tecnica-lanzamiento-y-devol-1.png",
 "w": 498,
 "h": 347,
 "origen": "Image72"
@@ -3938,7 +3938,7 @@ window.DB = {
 "palabras": 26,
 "imagenes": [
 {
-"src": "img/juegos/j088-ejercicio-de-tecnica-golpe-de-reves-1.png",
+"src": "j088-ejercicio-de-tecnica-golpe-de-reves-1.png",
 "w": 498,
 "h": 347,
 "origen": "Image72"
@@ -3986,7 +3986,7 @@ window.DB = {
 "palabras": 10,
 "imagenes": [
 {
-"src": "img/juegos/j089-partido-de-pickleball-1.png",
+"src": "j089-partido-de-pickleball-1.png",
 "w": 495,
 "h": 390,
 "origen": "Image73"
@@ -4161,7 +4161,7 @@ window.DB = {
 "palabras": 13,
 "imagenes": [
 {
-"src": "img/juegos/j094-aprendizaje-toque-de-dedos-1.png",
+"src": "j094-aprendizaje-toque-de-dedos-1.png",
 "w": 210,
 "h": 110,
 "origen": "Image87"
@@ -4206,7 +4206,7 @@ window.DB = {
 "palabras": 11,
 "imagenes": [
 {
-"src": "img/juegos/j095-aprendizaje-golpe-mano-baja-1.png",
+"src": "j095-aprendizaje-golpe-mano-baja-1.png",
 "w": 287,
 "h": 120,
 "origen": "Image88"
@@ -4252,7 +4252,7 @@ window.DB = {
 "palabras": 12,
 "imagenes": [
 {
-"src": "img/juegos/j096-secuencias-de-juego-dirigidas-1.png",
+"src": "j096-secuencias-de-juego-dirigidas-1.png",
 "w": 482,
 "h": 242,
 "origen": "Image89"
@@ -4298,7 +4298,7 @@ window.DB = {
 "palabras": 6,
 "imagenes": [
 {
-"src": "img/juegos/j097-partido-1.png",
+"src": "j097-partido-1.png",
 "w": 437,
 "h": 276,
 "origen": "Image90"
@@ -4343,7 +4343,7 @@ window.DB = {
 "palabras": 13,
 "imagenes": [
 {
-"src": "img/juegos/j098-vuelta-a-la-calma-1.png",
+"src": "j098-vuelta-a-la-calma-1.png",
 "w": 266,
 "h": 123,
 "origen": "Image91"
@@ -4412,7 +4412,7 @@ window.DB = {
 "palabras": 54,
 "imagenes": [
 {
-"src": "img/juegos/j100-pasa-y-cambia-1.png",
+"src": "j100-pasa-y-cambia-1.png",
 "w": 1456,
 "h": 720,
 "origen": "Image81"
@@ -4459,7 +4459,7 @@ window.DB = {
 "palabras": 39,
 "imagenes": [
 {
-"src": "img/juegos/j101-balon-salvador-1.png",
+"src": "j101-balon-salvador-1.png",
 "w": 1456,
 "h": 720,
 "origen": "Image82"
@@ -4506,7 +4506,7 @@ window.DB = {
 "palabras": 50,
 "imagenes": [
 {
-"src": "img/juegos/j102-los-cazadores-1.png",
+"src": "j102-los-cazadores-1.png",
 "w": 1456,
 "h": 720,
 "origen": "Image83"
@@ -4552,7 +4552,7 @@ window.DB = {
 "palabras": 9,
 "imagenes": [
 {
-"src": "img/juegos/j103-los-10-pases-1.png",
+"src": "j103-los-10-pases-1.png",
 "w": 1456,
 "h": 720,
 "origen": "Image84"
@@ -4598,7 +4598,7 @@ window.DB = {
 "palabras": 38,
 "imagenes": [
 {
-"src": "img/juegos/j104-la-zona-de-gol-1.png",
+"src": "j104-la-zona-de-gol-1.png",
 "w": 1456,
 "h": 720,
 "origen": "Image85"
@@ -4644,7 +4644,7 @@ window.DB = {
 "palabras": 33,
 "imagenes": [
 {
-"src": "img/juegos/j105-minibalonmano-1.png",
+"src": "j105-minibalonmano-1.png",
 "w": 1024,
 "h": 1024,
 "origen": "Image86"
@@ -4720,7 +4720,7 @@ window.DB = {
 "palabras": 42,
 "imagenes": [
 {
-"src": "img/juegos/j107-movilidad-articular-1.png",
+"src": "j107-movilidad-articular-1.png",
 "w": 467,
 "h": 347,
 "origen": "Image74"
@@ -4760,7 +4760,7 @@ window.DB = {
 "palabras": 74,
 "imagenes": [
 {
-"src": "img/juegos/j108-pilla-pilla-con-pelota-1.png",
+"src": "j108-pilla-pilla-con-pelota-1.png",
 "w": 181,
 "h": 130,
 "origen": "Image75"
@@ -4807,7 +4807,7 @@ window.DB = {
 "palabras": 53,
 "imagenes": [
 {
-"src": "img/juegos/j109-bingo-1.png",
+"src": "j109-bingo-1.png",
 "w": 180,
 "h": 132,
 "origen": "Image76"
@@ -4854,7 +4854,7 @@ window.DB = {
 "palabras": 51,
 "imagenes": [
 {
-"src": "img/juegos/j110-carreras-1.png",
+"src": "j110-carreras-1.png",
 "w": 621,
 "h": 420,
 "origen": "Image77"
@@ -4901,7 +4901,7 @@ window.DB = {
 "palabras": 69,
 "imagenes": [
 {
-"src": "img/juegos/j111-oleadas-de-situaciones-de-2-contra-1-1.png",
+"src": "j111-oleadas-de-situaciones-de-2-contra-1-1.png",
 "w": 487,
 "h": 347,
 "origen": "Image78"
@@ -4949,7 +4949,7 @@ window.DB = {
 "palabras": 61,
 "imagenes": [
 {
-"src": "img/juegos/j112-partido-1.png",
+"src": "j112-partido-1.png",
 "w": 145,
 "h": 80,
 "origen": "Image79"
@@ -4992,7 +4992,7 @@ window.DB = {
 "palabras": 28,
 "imagenes": [
 {
-"src": "img/juegos/j113-mindfulness-1.png",
+"src": "j113-mindfulness-1.png",
 "w": 343,
 "h": 273,
 "origen": "Image80"

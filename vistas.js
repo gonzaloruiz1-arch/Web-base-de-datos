@@ -501,7 +501,7 @@
       seccion('revision', '5. Revisión de los datos del Excel', 'Lo que encontramos al pasar el Excel a la web. Ninguno de estos puntos afecta a los seis juegos salvo el espacio de «Los cuatro castillos».', [
         h('ul', { class: 'lista-limpia' }, CT.revision.map((r) => h('li', {}, r))),
         h('figure', { style: { margin: '18px 0 0', maxWidth: '360px' } },
-          h('div', { class: 'marco-imagen' }, h('img', { src: 'img/juegos/sin-asignar-image31.png', alt: 'Imagen del Excel sin asignar: siete jugadores en círculo con un balón', width: 270, height: 225 })),
+          h('div', { class: 'marco-imagen' }, h('img', { src: 'sin-asignar-image31.png', alt: 'Imagen del Excel sin asignar: siete jugadores en círculo con un balón', width: 270, height: 225 })),
           h('figcaption', { class: 'pie-imagen' }, 'La imagen descolocada de la página 4, sin asignar a ningún juego.'))
       ], 'blanca'),
       seccion('faltan', '6. Documentos que no recibimos', null, [h('ul', { class: 'lista-limpia' }, CT.faltan.map((r) => h('li', {}, r)))]),
