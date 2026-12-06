@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El cuerpo dispone, la mente predispone</title>
+  <meta name="description" content="Progresión de seis juegos para la iniciación a los deportes de invasión. Juegos e Iniciación Deportiva, 3.º de CAFyD, Universidad Europea del Atlántico.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230d5a99'/%3E%3Cpath d='M10 50 H22 V40 H34 V28 H46 V16 H56' fill='none' stroke='white' stroke-width='5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/fuentes.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="saltar" href="#app">Saltar al contenido</a>
+  <header class="barra">
+    <div class="contenedor">
+      <a class="marca" href="#/">
+        <b>El cuerpo dispone, la mente predispone</b>
+        <span>Juegos e Iniciación Deportiva, 3.º CAFyD</span>
+      </a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="nav-principal">Menú</button>
+      <nav class="nav" id="nav-principal" aria-label="Apartados">
+        <a href="#/" data-ruta="inicio">Progresión</a>
+        <a href="#/fichas" data-ruta="fichas">Fichas</a>
+        <a href="#/teoria" data-ruta="teoria">Teoría</a>
+        <a href="#/catalogo" data-ruta="catalogo">Base de datos</a>
+        <a href="#/graficos" data-ruta="graficos">Gráficos</a>
+        <a href="#/bonus" data-ruta="bonus">Bonus</a>
+        <a href="#/informe" data-ruta="informe">Informe</a>
+      </nav>
+      <a class="boton peque expo-corto" href="#/expo/1">Modo exposición</a>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <div>
+        <p id="pie-texto"></p>
+        <p>Juegos e imágenes: base de datos «Diario de prácticas» de la asignatura. Valoraciones y análisis: trabajo del grupo.</p>
+      </div>
+      <div>
+        <p><a href="#/expo/1">Modo exposición</a></p>
+        <p><a href="#/informe">Informe y rúbrica</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <noscript><p style="padding:20px">Esta web necesita JavaScript activado para mostrar la exposición y la base de datos.</p></noscript>
+
+  <script src="js/data.js"></script>
+  <script src="js/contenido.js"></script>
+  <script src="js/graficos.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/vistas.js"></script>
+  <script src="js/expo.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+EL CUERPO DISPONE, LA MENTE PREDISPONE
+Web para la exposición de Juegos e Iniciación Deportiva
+3.º de CAFyD · Universidad Europea del Atlántico (Santander)
+
+
+CÓMO ABRIRLA
+1. Descomprimid el ZIP en una carpeta (no la abráis desde dentro del ZIP).
+2. Haced doble clic en index.html.
+
+Funciona en Chrome, Edge, Firefox o Safari sin conexión a Internet y sin
+instalar nada: los datos, las imágenes y las tipografías van dentro de la carpeta.
+Llevad la carpeta en un USB por si el ordenador del aula no tiene red.
+
+
+MODO EXPOSICIÓN
+Se abre con el botón «Modo exposición» de la barra superior o con
+«Empezar la exposición» en la portada. Son 14 pantallas: portada, objetivo,
+modelos, procesamiento, los seis juegos, análisis comparativo, conclusión y
+dos anexos (sesión de Santos Berrocal y transferencia).
+
+Teclas:
+  Flecha derecha, espacio o AvPág ... siguiente
+  Flecha izquierda o RePág .......... anterior
+  1 a 6 ............................. salta a ese juego
+  N ................................. guion oral de la pantalla
+  A ................................. explicación ampliada
+  F ................................. pantalla completa
+  Esc ............................... cierra el panel abierto; si no hay ninguno, sale
+
+Los mandos de presentación que envían AvPág/RePág también sirven.
+En el proyector conviene usar pantalla completa (F): el texto se ajusta solo
+al tamaño de la pantalla.
+
+
+QUÉ HAY EN CADA APARTADO
+Progresión    Portada con los seis juegos y el recorrido completo de la exposición.
+Fichas        Ficha de cada juego: datos originales del Excel, análisis del
+              aprendizaje, modelo, transición al siguiente y guion oral.
+Teoría        Modelos vertical y horizontal, transferencia, procesamiento de la
+              información, lógica interna y sesión de Santos Berrocal.
+Base de datos Los 114 registros del Excel con buscador, filtros, tarjetas o
+              tabla, y la ficha completa de cada juego.
+Gráficos      18 gráficos con los datos del Excel y la matriz de valoración de
+              los 77 juegos; cada uno tiene su tabla de datos.
+Bonus         Constructor de sesiones, laboratorio de lógica interna y test.
+Informe       Selección y orden de los juegos, tabla de la progresión, tabla de
+              valoración de los 77 juegos, comprobación de la rúbrica, revisión
+              de datos y documentos que faltaban. Se puede imprimir o guardar
+              en PDF con el botón de la parte superior.
+
+
+ANTES DE PRESENTAR
+Nombres del grupo: abrid js/contenido.js con un editor de texto (el Bloc de
+notas sirve), buscad la línea
+
+    autores: ''
+
+y escribid los nombres entre las comillas, por ejemplo:
+
+    autores: 'Ana Pérez, Luis Gómez y Marta Ruiz'
+
+Guardad y recargad la página. Los nombres aparecen en la portada, en la
+portada del modo exposición y en el pie.
+
+Fotos: las imágenes de img/juegos son los esquemas que venían en el Excel.
+Si tenéis fotos de los juegos, guardadlas en formato PNG con el mismo nombre
+de archivo que la imagen que sustituyen.
+
+Textos: casi todo el texto del trabajo (análisis, guiones, informe, test)
+está en js/contenido.js. Los datos del Excel están en js/data.js.
+
+
+ESTRUCTURA DE LA CARPETA
+index.html        página que hay que abrir
+css/styles.css    estilos
+css/fuentes.css   tipografías Barlow y Barlow Condensed (licencia SIL Open Font
+                  License en css/LICENCIA-fuentes-OFL.txt)
+js/data.js        los 114 registros del Excel, ya revisados
+js/contenido.js   textos del trabajo
+js/graficos.js    gráficos en SVG, sin librerías externas
+js/app.js         portada, fichas, teoría y navegación
+js/vistas.js      base de datos, gráficos, bonus e informe
+js/expo.js        modo exposición
+img/juegos/       esquemas de los juegos sacados del Excel
+
+
+DOCUMENTOS QUE NO TENÍAMOS
+- La rúbrica en PDF: los criterios se han comprobado con la lista del encargo,
+  sin los descriptores de cada nivel.
+- El Word del modelo de sesión de Santos Berrocal: se han usado las cinco
+  fases y los tiempos que indicaba el encargo.
+- El Excel original: se ha trabajado con su exportación a PDF.
+- Fotografías de los juegos: se usan los esquemas del Excel.
